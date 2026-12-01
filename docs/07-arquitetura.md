@@ -31,7 +31,7 @@
 ```
 Dependências apontam **para dentro** (apresentação → serviço → domínio ← infraestrutura via interfaces). Isso sustenta DIP e mantém o domínio testável sem web nem banco.
 
-## Alternativas avaliadas (decisão da equipe)
+## Alternativas avaliadas
 
 **Como implementar o ciclo de status do objeto** — este é o ponto onde o padrão **State** entra:
 
